@@ -57,5 +57,6 @@
   - Set up local PostgreSQL database `bookly_db` and verified TCP connection on `localhost:5432`.
   - Created `.env`, `.gitignore`, `src/config.py` (`Settings(BaseSettings)`), `src/db/main.py` (`async_engine` + `init_db()`), and wired `life_span` into `src/__init__.py`.
   - Removed unused `src/books/config.py`, created `src/books/models.py` (`Book` SQLModel table with `UUID` primary key and timestamps), and verified `public.books` table creation in `bookly_db`.
+  - Fixed imports and syntax in `src/db/main.py`, initialized Git repository, added `README.md`, and pushed to GitHub (`sujitkr268/FastApi`).
 - **Next Action:**
   - Move to **Lecture 6**: add `get_session()` in `src/db/main.py`, create `src/books/service.py`, update `src/books/schemas.py`, and connect `src/books/routes.py` to PostgreSQL.
